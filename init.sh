@@ -10,8 +10,8 @@ if [ ! -d "$VENV" ]; then
 fi
 
 echo "Installing dependencies"
-"$VENV/bin/pip" install --upgrade pip -q
-"$VENV/bin/pip" install -r "$SCRIPT_DIR/requirements.txt" -q
+"$VENV/bin/python" -m pip install --upgrade pip -q
+"$VENV/bin/python" -m pip install -r "$SCRIPT_DIR/requirements.txt" -q
 
 if [ ! -f "$SCRIPT_DIR/.env" ]; then
     echo "No .env file found — copying .env.example to .env"
